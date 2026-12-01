@@ -488,3 +488,29 @@ sessions.append(newSession)
 #total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=5900
 #session start at 11:16 am
 
+newSession = {'subject':subject, 'date':'20261201','session': '004', 'FOV#':0,
+              'fps': 9.96, 'magnification': 2.0, 'depth': 346.81, 'angle': 42.78,
+              'laserPower': 70,'wavelength': 920, 'nFrames': 8260,
+              'brainArea': 'A1_lowFreq', 'sessionLabel': 'band_noise_70dB',
+              'pmt': [0,1], 'paradigm':'sound_tuning'}
+sessions.append(newSession)
+#350 trials
+#70 dB SPL
+#center freq 14700 Hz
+#total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=8260
+#session start at 11:26 am
+#ABORTED - sound_tuning.py restarted when sound server crashed. restarted sound server.
+
+newSession = {'subject':subject, 'date':'20261201','session': '005', 'FOV#':0,
+              'fps': 9.96, 'magnification': 2.0, 'depth': 346.81, 'angle': 42.78,
+              'laserPower': 70,'wavelength': 920, 'nFrames': 8260,
+              'brainArea': 'A1_lowFreq', 'sessionLabel': 'band_noise_70dB',
+              'pmt': [0,1], 'paradigm':'sound_tuning'}
+sessions.append(newSession)
+#350 trials
+#70 dB SPL
+#center freq 14700 Hz
+#total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=8260
+#session start at 11:28 am
+#use this band noise for 14.7 kHz, not session 004 (aborted)
+
