@@ -653,7 +653,7 @@ sessions.append(newSession)
 #total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=8260
 #session start at 3:19 pm
 
-newSession = {'subject':subject, 'date':'20261201','session': '018', 'FOV#':1,
+newSession = {'subject':subject, 'date':'20261201','session': '018', 'FOV#':2,
               'fps': 9.96, 'magnification': 2.0, 'depth': 135.46, 'angle': 42.78,
               'laserPower': 75,'wavelength': 920, 'nFrames': 7550,
               'brainArea': 'AAF_highFreq', 'sessionLabel': 'pure_tones_72dB',
