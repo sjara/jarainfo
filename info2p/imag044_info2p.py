@@ -831,6 +831,9 @@ sessions.append(newSession)
 #BF modes 
 #total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=7550
 #session start at 12:37 pm
+#Moved directly down from FOV0 to FOV1 with no x or y movement
+
+
 
 
 
