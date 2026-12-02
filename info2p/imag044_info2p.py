@@ -832,6 +832,20 @@ sessions.append(newSession)
 #total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=7550
 #session start at 12:37 pm
 #Moved directly down from FOV0 to FOV1 with no x or y movement
+#too few cells, so moved down to FOV2 for session 011
+
+newSession = {'subject':subject, 'date':'20261202','session': '011', 'FOV#':2,
+              'fps': 9.96, 'magnification': 2.0, 'depth': 371.65, 'angle': 42.78,
+              'laserPower': 78,'wavelength': 920, 'nFrames': 7550,
+              'brainArea': 'A1_highFreq', 'sessionLabel': 'pure_tones_72dB',
+              'pmt': [0,1], 'paradigm':'sound_tuning'}
+sessions.append(newSession)
+#320 trials
+#72 dB SPL
+#BF modes 
+#total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=7550
+#session start at 1:04 pm
+
 
 
 
