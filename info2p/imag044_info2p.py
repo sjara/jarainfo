@@ -748,6 +748,22 @@ sessions.append(newSession)
 #F0 3641 Hz
 #total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=5900
 #session start at 11:03 am
+#exited sound_tuning.py before 2p imaging finished, which may impede analysis. RERUN!
+
+newSession = {'subject':subject, 'date':'20261202','session': '004', 'FOV#':0,
+              'fps': 9.96, 'magnification': 2.0, 'depth': 175.13, 'angle': 42.78,
+              'laserPower': 30,'wavelength': 920, 'nFrames': 5900,
+              'brainArea': 'A1_highFreq', 'sessionLabel': 'chord_tones_68dB',
+              'pmt': [0,1], 'paradigm':'sound_tuning'}
+sessions.append(newSession)
+#250 trials
+#68 dB SPL
+#F0 3641 Hz
+#total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=5900
+#session start at 11:12 am
+#redo of session 003, in case analysis of 003 fails due to extra artifactual behavioral events at end
+
+
 
 
 
