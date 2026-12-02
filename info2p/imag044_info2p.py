@@ -848,8 +848,8 @@ sessions.append(newSession)
 #few cells, so moved down to FOV3 for session 012
 
 newSession = {'subject':subject, 'date':'20261202','session': '012', 'FOV#':3,
-              'fps': 9.96, 'magnification': 2.0, 'depth': 371.65, 'angle': 42.78,
-              'laserPower': 78,'wavelength': 920, 'nFrames': 7550,
+              'fps': 9.96, 'magnification': 2.0, 'depth': 148.16, 'angle': 42.78,
+              'laserPower': 31,'wavelength': 920, 'nFrames': 7550,
               'brainArea': 'AAF_highFreq', 'sessionLabel': 'pure_tones_72dB',
               'pmt': [0,1], 'paradigm':'sound_tuning'}
 sessions.append(newSession)
