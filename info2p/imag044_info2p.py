@@ -1046,7 +1046,7 @@ sessions.append(newSession)
 #total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=5900
 #session start at 12:24 pm
 
-newSession = {'subject':subject, 'date':'20261203','session': '006', 'FOV#':1,
+newSession = {'subject':subject, 'date':'20261203','session': '006', 'FOV#':0,
               'fps': 9.96, 'magnification': 2.0, 'depth': 138.98, 'angle': 42.78,
               'laserPower': 34,'wavelength': 920, 'nFrames': 8260,
               'brainArea': 'A2_highFreq', 'sessionLabel': 'fading_noise_45_75dB',
@@ -1057,7 +1057,7 @@ sessions.append(newSession)
 #total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=8260
 #session start at 12:34 pm
 
-newSession = {'subject':subject, 'date':'20261203','session': '007', 'FOV#':0,
+newSession = {'subject':subject, 'date':'20261203','session': '007', 'FOV#':1,
               'fps': 9.96, 'magnification': 2.0, 'depth': 374.33, 'angle': 42.78,
               'laserPower': 80,'wavelength': 920, 'nFrames': 7550,
               'brainArea': 'A2_highFreq', 'sessionLabel': 'pure_tones_72dB',
