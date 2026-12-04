@@ -75,3 +75,11 @@ sessions.append(newSession)
 #17100 fr, 450 trials, session 002
 #running same set of frequencies and intensities to compare to other mice
 #PCO software got hung up at 99%, going to see if that matters for the data
+
+newSession = {'subject':subject, 'date':'20261204', 'time': '151046', 'suffix':'EDV',
+              'sessionLabel': 'intensitytoneTrains', 'signalType':signalType, 
+              'LED':6, 'depth':300, 'frequencies':[3,4.8,7.5,10,12,18.5,22.5,26,30], 'intensities':[70,60,60,55,50,60,60,65,70],
+              'paradigm':'widefield_mapping'}
+sessions.append(newSession)
+#17100 fr, 450 trials, session 000
+#running same set of frequencies and intensities to compare to previous sessions
