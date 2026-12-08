@@ -1158,6 +1158,19 @@ newSession = {'subject':subject, 'date':'20261208','session': '000', 'FOV#':0,
 sessions.append(newSession)
 #320 trials
 #72 dB SPL
-#BF mode 
+#BF modes 4446 and 14736 Hz
 #total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=7550
 #session start at 10:01 am
+
+newSession = {'subject':subject, 'date':'20261208','session': '001', 'FOV#':0,
+              'fps': 9.96, 'magnification': 2.0, 'depth': 338.02, 'angle': 42.78,
+              'laserPower': 80,'wavelength': 920, 'nFrames': 8260,
+              'brainArea': 'A1_highFreq', 'sessionLabel': 'band_noise_70dB',
+              'pmt': [0,1], 'paradigm':'sound_tuning'}
+sessions.append(newSession)
+#350 trials
+#70 dB SPL
+#center freq 14736 Hz
+#total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=8260
+#session start at 10:27 am
+
