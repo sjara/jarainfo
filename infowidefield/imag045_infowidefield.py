@@ -83,3 +83,44 @@ newSession = {'subject':subject, 'date':'20261204', 'time': '151046', 'suffix':'
 sessions.append(newSession)
 #17100 fr, 450 trials, session 000
 #running same set of frequencies and intensities to compare to previous sessions
+
+newSession = {'subject':subject, 'date':'20261208', 'time': '114628', 'suffix':'EDV',
+              'sessionLabel': 'intensitytoneTrains', 'signalType':signalType, 
+              'LED':6, 'depth':300, 'frequencies':[22,22,22,30,30,30,42,42,42], 'intensities':[45,55,65,45,55,65,45,55,65],
+              'paradigm':'widefield_mapping'}
+sessions.append(newSession)
+#17100 fr, 450 trials, session 000
+#testing the high frequency range with 3x3 grid of intensities and frequencies
+
+newSession = {'subject':subject, 'date':'20261208', 'time': '121813', 'suffix':'EDV',
+              'sessionLabel': 'intensitytoneTrains', 'signalType':signalType, 
+              'LED':6, 'depth':300, 'frequencies':[8.5,8.5,8.5,12,12,12,17,17,17], 'intensities':[35,45,55,30,40,50,35,45,55],
+              'paradigm':'widefield_mapping'}
+sessions.append(newSession)
+#17100 fr, 450 trials, session 001
+#testing the mid frequency range with 3x3 grid of intensities and frequencies
+#session failed, incorrect max triggers were inputed into the TimeStamper
+
+newSession = {'subject':subject, 'date':'20261208', 'time': '123456', 'suffix':'EDV',
+              'sessionLabel': 'intensitytoneTrains', 'signalType':signalType, 
+              'LED':6, 'depth':300, 'frequencies':[8.5,8.5,8.5,12,12,12,17,17,17], 'intensities':[35,45,55,30,40,50,35,45,55],
+              'paradigm':'widefield_mapping'}
+sessions.append(newSession)
+#17100 fr, 450 trials, session 001
+#testing the mid frequency range with 3x3 grid of intensities and frequencies
+
+newSession = {'subject':subject, 'date':'20261208', 'time': '125742', 'suffix':'EDV',
+              'sessionLabel': 'intensitytoneTrains', 'signalType':signalType, 
+              'LED':6, 'depth':300, 'frequencies':[3,17,30], 'intensities':[65,55,55],
+              'paradigm':'widefield_mapping'}
+sessions.append(newSession)
+#5700 fr, 150 trials, session 002
+#after idendifying a good low, med, high frequency/intensity, we are testing just those three
+
+ewSession = {'subject':subject, 'date':'20261208', 'time': '130818', 'suffix':'EDV',
+              'sessionLabel': 'intensitytoneTrains', 'signalType':signalType, 
+              'LED':6, 'depth':300, 'frequencies':[3,17,30], 'intensities':[70,55,55],
+              'paradigm':'widefield_mapping'}
+sessions.append(newSession)
+#5700 fr, 150 trials, session 002
+#wasn't satisfied with the last recording so the low frequency intesnsity was increased
