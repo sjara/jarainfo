@@ -882,3 +882,17 @@ sessions.append(newSession)
 #70 dB SPL
 #total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=8260
 #session start at 2:26 pm
+
+newSession = {'subject':subject, 'date':'20261209','session': '014', 'FOV#':3,
+              'fps': 9.96, 'magnification': 2.0, 'depth': 168.83, 'angle': 42.22,
+              'laserPower': 37,'wavelength': 920, 'nFrames': 5900,
+              'brainArea': 'A2_highFreq', 'sessionLabel': 'am_noise_68dB',
+              'pmt': [0,1], 'paradigm':'sound_tuning'}
+sessions.append(newSession)
+#250 trials
+#68 dB SPL
+#total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=5900
+#session start at 2:41 pm
+
+
+
