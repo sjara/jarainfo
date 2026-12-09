@@ -729,3 +729,16 @@ sessions.append(newSession)
 #BF mode at 
 #total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=7550
 #session start at 10:01 am
+#no reponsive cells, so moved to nearby FOV
+
+newSession = {'subject':subject, 'date':'20261209','session': '001', 'FOV#':1,
+              'fps': 9.96, 'magnification': 2.0, 'depth': 161.78, 'angle': 42.22,
+              'laserPower': 35,'wavelength': 920, 'nFrames': 7550,
+              'brainArea': 'AAF_highFreq', 'sessionLabel': 'pure_tones_72dB',
+              'pmt': [0,1], 'paradigm':'sound_tuning'}
+sessions.append(newSession)
+#320 trials
+#72 dB SPL
+#BF mode at 
+#total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=7550
+#session start at 10:31 am
