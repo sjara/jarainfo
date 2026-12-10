@@ -46,17 +46,17 @@ sessions.append(newSession)
 
 newSession = {'subject':subject, 'date':'20261110', 'time': '120812', 'suffix':'EDV',
               'sessionLabel': 'intensitytoneTrains', 'signalType':signalType, 
-              'LED':9, 'depth':300, 'frequencies':[3,15.5,28], 'intensities':[60,55,60],
+              'LED':8, 'depth':300, 'frequencies':[3,15.5,28], 'intensities':[60,55,60],
               'paradigm':'widefield_mapping'}
 sessions.append(newSession)
 #5700 fr, 150 trials, session 000
 #zoomed in 300 microns past where blood vessels were most clear
-#used 9 LED
+#used 8 LED
 #test sequence before full mapping
 
 newSession = {'subject':subject, 'date':'20261110', 'time': '123426', 'suffix':'EDV',
               'sessionLabel': 'intensitytoneTrains', 'signalType':signalType, 
-              'LED':9, 'depth':300, 'frequencies':[3,4.8,7.5,10,12,18.5,22.5,26,30], 'intensities':[70,60,60,55,50,60,60,65,70],
+              'LED':8, 'depth':300, 'frequencies':[3,4.8,7.5,10,12,18.5,22.5,26,30], 'intensities':[70,60,60,55,50,60,60,65,70],
               'paradigm':'widefield_mapping'}
 sessions.append(newSession)
 #17100 fr, 450 trials, session 001
@@ -65,11 +65,48 @@ sessions.append(newSession)
 
 newSession = {'subject':subject, 'date':'20261110', 'time': '130331', 'suffix':'EDV',
               'sessionLabel': 'intensitytoneTrains', 'signalType':signalType, 
-              'LED':9, 'depth':300, 'frequencies':[3,4.8,7.5,10,12,18.5,22.5,26,30], 'intensities':[70,60,60,55,50,60,60,65,70],
+              'LED':8, 'depth':300, 'frequencies':[3,4.8,7.5,10,12,18.5,22.5,26,30], 'intensities':[70,60,60,55,50,60,60,65,70],
               'paradigm':'widefield_mapping'}
 sessions.append(newSession)
 #17100 fr, 450 trials, session 002
 #running same set of frequencies and intensities again as sanity check
 
+newSession = {'subject':subject, 'date':'20261210', 'time': '132217', 'suffix':'EDV',
+              'sessionLabel': 'intensitytoneTrains', 'signalType':signalType, 
+              'LED':8, 'depth':300, 'frequencies':[8.5,8.5,8.5,12,12,12,17,17,17], 'intensities':[35,45,55,30,40,50,35,45,55],
+              'paradigm':'widefield_mapping'}
+sessions.append(newSession)
+#17100 fr, 450 trials, session 000
+#testing the medium frequency range with 3x3 grid of intensities and frequencies to get good mid freq poles
 
+newSession = {'subject':subject, 'date':'20261210', 'time': '134944', 'suffix':'EDV',
+              'sessionLabel': 'intensitytoneTrains', 'signalType':signalType, 
+              'LED':8, 'depth':300, 'frequencies':[22,22,22,30,30,30,42,42,42], 'intensities':[45,55,65,45,55,65,50,60,70],
+              'paradigm':'widefield_mapping'}
+sessions.append(newSession)
+#17100 fr, 450 trials, session 001
+#testing the high frequency range with 3x3 grid of intensities and frequencies to get good high freq poles
 
+newSession = {'subject':subject, 'date':'20261210', 'time': '141613', 'suffix':'EDV',
+              'sessionLabel': 'intensitytoneTrains', 'signalType':signalType, 
+              'LED':8, 'depth':300, 'frequencies':[3,22,30], 'intensities':[70,55,75],
+              'paradigm':'widefield_mapping'}
+sessions.append(newSession)
+#5700 fr, 150 trials, session 002
+#testing a 3 frequency session with low, mid, and high frequencies to see if the map is consistent with the previous sessions
+
+newSession = {'subject':subject, 'date':'20261210', 'time': '142811', 'suffix':'EDV',
+              'sessionLabel': 'intensitytoneTrains', 'signalType':signalType, 
+              'LED':8, 'depth':300, 'frequencies':[5,22,30], 'intensities':[70,55,75],
+              'paradigm':'widefield_mapping'}
+sessions.append(newSession)
+#5700 fr, 150 trials, session 003
+#testing a 3 frequency session with a higher low
+
+newSession = {'subject':subject, 'date':'20261210', 'time': '143846', 'suffix':'EDV',
+              'sessionLabel': 'intensitytoneTrains', 'signalType':signalType, 
+              'LED':8, 'depth':300, 'frequencies':[4,22,30], 'intensities':[60,55,75],
+              'paradigm':'widefield_mapping'}
+sessions.append(newSession)
+#5700 fr, 150 trials, session 004
+#testing another 3 frequency session with a slightly lower low frequency to see if the map changes
