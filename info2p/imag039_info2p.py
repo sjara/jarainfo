@@ -1035,6 +1035,7 @@ sessions.append(newSession)
 #total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=4263
 #session start at 12:31 pm
 #run with only 4 rates between 4-32 Hz mistakenly. will rerun with 11 rates 4-128 Hz
+#Aborted before completion becuase wrong sounds were used. Replaced with session 007.
 
 newSession = {'subject':subject, 'date':'20261029','session': '006', 'FOV#':0,
               'fps': 9.96, 'magnification': 2.0, 'depth': 131.37, 'angle': 42.19,
