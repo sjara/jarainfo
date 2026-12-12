@@ -1593,6 +1593,7 @@ sessions.append(newSession)
 #F0 8090 Hz, irrational
 #total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=5900
 #session start at 2:57 pm
+#behavior file missing (found to be missing on 20261211)
 
 newSession = {'subject':subject, 'date':'20261105','session': '018', 'FOV#':2,
               'fps': 9.96, 'magnification': 2.0, 'depth': 165.97, 'angle': 42.17,
