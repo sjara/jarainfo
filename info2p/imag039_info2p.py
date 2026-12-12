@@ -61,7 +61,7 @@ sessions.append(newSession)
 
 newSession = {'subject':subject, 'date':'20260717', 'session': '004',
               'fps': 9.96, 'magnification': 2.0, 'depth': 159.8, 'angle': 42.34,
-              'laserPower': 27, 'wavelength': 920, 'nFrames': 6615,
+              'laserPower': 27, 'wavelength': 920, 'nFrames': 16000,
               'brainArea': 'A2_highFreq', 'sessionLabel': 'natSounds', 
               'pmt': [0,1], 'paradigm':'natural_sound_detection'}
 sessions.append(newSession)
