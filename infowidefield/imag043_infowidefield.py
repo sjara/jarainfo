@@ -49,3 +49,36 @@ newSession = {'subject':subject, 'date':'20261106', 'time': '142353', 'suffix':'
 sessions.append(newSession)
 #11400 fr, 150 trials, session 002
 #testing a full frequency sweep a second time with slightly higher intesnsities
+
+newSession = {'subject':subject, 'date':'20261214', 'time': '134713', 'suffix':'EDV',
+              'sessionLabel': 'intensitytoneTrains', 'signalType':signalType, 
+              'LED':8, 'depth':300, 'frequencies':[4,17,30], 'intensities':[60,55,65],
+              'paradigm':'widefield_mapping'}
+sessions.append(newSession)
+#5700 fr, 150 trials, session 000
+#testing a generic low/mid/high frequency trio
+
+newSession = {'subject':subject, 'date':'20261214', 'time': '140358', 'suffix':'EDV',
+              'sessionLabel': 'intensitytoneTrains', 'signalType':signalType, 
+              'LED':8, 'depth':300, 'frequencies':[4,22,30], 'intensities':[65,60,70],
+              'paradigm':'widefield_mapping'}
+sessions.append(newSession)
+#5700 fr, 150 trials, session 001
+#testing a slightly different low/mid/high frequency trio
+
+newSession = {'subject':subject, 'date':'20261214', 'time': '141509', 'suffix':'EDV',
+              'sessionLabel': 'intensitytoneTrains', 'signalType':signalType, 
+              'LED':8, 'depth':300, 'frequencies':[4,22,30], 'intensities':[60,55,65],
+              'paradigm':'widefield_mapping'}
+sessions.append(newSession)
+#5700 fr, 150 trials, session 002
+#testing a slightly different low/mid/high frequency trio
+
+newSession = {'subject':subject, 'date':'20261214', 'time': '142521', 'suffix':'EDV',
+              'sessionLabel': 'intensitytoneTrains', 'signalType':signalType, 
+              'LED':8, 'depth':600, 'frequencies':[4,22,30], 'intensities':[60,55,65],
+              'paradigm':'widefield_mapping'}
+sessions.append(newSession)
+#5700 fr, 150 trials, session 003
+#testing 600 micron depth to see how it effects the map, using same low/mid/high frequency trio as previous session
+
