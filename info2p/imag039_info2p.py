@@ -365,6 +365,7 @@ newSession = {'subject':subject, 'date':'20260730','session': '000',
               'brainArea': 'A1_lowFreq', 'sessionLabel': 'AMfading',
               'pmt': [0,1], 'paradigm':'sound_tuning'}
 sessions.append(newSession)
+#WF_map imag039_20260716_115004
 #320 trials
 
 newSession = {'subject':subject, 'date':'20260730','session': '001',
@@ -373,6 +374,7 @@ newSession = {'subject':subject, 'date':'20260730','session': '001',
               'brainArea': 'A1_lowFreq', 'sessionLabel': 'tuningFreq',
               'pmt': [0,1], 'paradigm':'am_tuning'}
 sessions.append(newSession)
+#WF_map imag039_20260716_115004
 #320 trials
 
 newSession = {'subject':subject, 'date':'20260730','session': '002',
@@ -381,6 +383,7 @@ newSession = {'subject':subject, 'date':'20260730','session': '002',
               'brainArea': 'A1_lowFreq', 'sessionLabel': 'tuningAM',
               'pmt': [0,1], 'paradigm':'am_tuning'}
 sessions.append(newSession)
+#WF_map imag039_20260716_115004
 #220 trials
 
 newSession = {'subject':subject, 'date':'20260730','session': '003',
@@ -389,6 +392,7 @@ newSession = {'subject':subject, 'date':'20260730','session': '003',
               'brainArea': 'A1_lowFreq', 'sessionLabel': 'AMfading',
               'pmt': [0,1], 'paradigm':'sound_tuning'}
 sessions.append(newSession)
+#WF_map imag039_20260716_115004
 #320 trials
 
 newSession = {'subject':subject, 'date':'20260730','session': '004',
@@ -397,6 +401,7 @@ newSession = {'subject':subject, 'date':'20260730','session': '004',
               'brainArea': 'A1_lowFreq', 'sessionLabel': 'tuningFreq',
               'pmt': [0,1], 'paradigm':'am_tuning'}
 sessions.append(newSession)
+#WF_map imag039_20260716_115004
 #320 trials
 
 newSession = {'subject':subject, 'date':'20260730','session': '005',
@@ -405,6 +410,7 @@ newSession = {'subject':subject, 'date':'20260730','session': '005',
               'brainArea': 'A1_lowFreq', 'sessionLabel': 'tuningAM',
               'pmt': [0,1], 'paradigm':'am_tuning'}
 sessions.append(newSession)
+#WF_map imag039_20260716_115004
 #220 trials
 
 newSession = {'subject':subject, 'date':'20260730','session': '006',
@@ -413,6 +419,7 @@ newSession = {'subject':subject, 'date':'20260730','session': '006',
               'brainArea': 'A2_lowFreq', 'sessionLabel': 'AMfading',
               'pmt': [0,1], 'paradigm':'sound_tuning'}
 sessions.append(newSession)
+#WF_map imag039_20260716_115004
 #320 trials
 
 newSession = {'subject':subject, 'date':'20260730','session': '007',
@@ -421,6 +428,7 @@ newSession = {'subject':subject, 'date':'20260730','session': '007',
               'brainArea': 'A2_lowFreq', 'sessionLabel': 'tuningFreq',
               'pmt': [0,1], 'paradigm':'am_tuning'}
 sessions.append(newSession)
+#WF_map imag039_20260716_115004
 #320 trials
 
 newSession = {'subject':subject, 'date':'20260730','session': '008',
@@ -429,6 +437,7 @@ newSession = {'subject':subject, 'date':'20260730','session': '008',
               'brainArea': 'A2_lowFreq', 'sessionLabel': 'tuningAM',
               'pmt': [0,1], 'paradigm':'am_tuning'}
 sessions.append(newSession)
+#WF_map imag039_20260716_115004
 #220 trials
 
 newSession = {'subject':subject, 'date':'20260730','session': '009',
@@ -437,6 +446,7 @@ newSession = {'subject':subject, 'date':'20260730','session': '009',
               'brainArea': 'A2_lowFreq', 'sessionLabel': 'AMfading',
               'pmt': [0,1], 'paradigm':'sound_tuning'}
 sessions.append(newSession)
+#WF_map imag039_20260716_115004
 #320 trials
 
 newSession = {'subject':subject, 'date':'20260730','session': '010',
@@ -445,6 +455,7 @@ newSession = {'subject':subject, 'date':'20260730','session': '010',
               'brainArea': 'A2_lowFreq', 'sessionLabel': 'tuningFreq',
               'pmt': [0,1], 'paradigm':'am_tuning'}
 sessions.append(newSession)
+#WF_map imag039_20260716_115004
 #320 trials
 
 newSession = {'subject':subject, 'date':'20260730','session': '011',
@@ -453,6 +464,7 @@ newSession = {'subject':subject, 'date':'20260730','session': '011',
               'brainArea': 'A2_lowFreq', 'sessionLabel': 'tuningAM',
               'pmt': [0,1], 'paradigm':'am_tuning'}
 sessions.append(newSession)
+#WF_map imag039_20260716_115004
 #220 trials
 
 newSession = {'subject':subject, 'date':'20260730','session': '012',
@@ -461,6 +473,7 @@ newSession = {'subject':subject, 'date':'20260730','session': '012',
               'brainArea': 'A2_highFreq', 'sessionLabel': 'AMfading',
               'pmt': [0,1], 'paradigm':'sound_tuning'}
 sessions.append(newSession)
+#WF_map imag039_20260716_115004
 #320 trials
 
 newSession = {'subject':subject, 'date':'20260730','session': '013',
@@ -469,6 +482,7 @@ newSession = {'subject':subject, 'date':'20260730','session': '013',
               'brainArea': 'A2_highFreq', 'sessionLabel': 'tuningFreq',
               'pmt': [0,1], 'paradigm':'am_tuning'}
 sessions.append(newSession)
+#WF_map imag039_20260716_115004
 #320 trials
 
 newSession = {'subject':subject, 'date':'20260730','session': '014',
@@ -477,6 +491,7 @@ newSession = {'subject':subject, 'date':'20260730','session': '014',
               'brainArea': 'A2_highFreq', 'sessionLabel': 'tuningAM',
               'pmt': [0,1], 'paradigm':'am_tuning'}
 sessions.append(newSession)
+#WF_map imag039_20260716_115004
 #220 trials
 
 newSession = {'subject':subject, 'date':'20260730','session': '015',
@@ -485,6 +500,7 @@ newSession = {'subject':subject, 'date':'20260730','session': '015',
               'brainArea': 'A2_highFreq', 'sessionLabel': 'AMfading',
               'pmt': [0,1], 'paradigm':'sound_tuning'}
 sessions.append(newSession)
+#WF_map imag039_20260716_115004
 #320 trials
 
 newSession = {'subject':subject, 'date':'20260730','session': '016',
@@ -493,6 +509,7 @@ newSession = {'subject':subject, 'date':'20260730','session': '016',
               'brainArea': 'A2_highFreq', 'sessionLabel': 'tuningFreq',
               'pmt': [0,1], 'paradigm':'am_tuning'}
 sessions.append(newSession)
+#WF_map imag039_20260716_115004
 #320 trials
 
 newSession = {'subject':subject, 'date':'20260730','session': '017',
@@ -501,6 +518,7 @@ newSession = {'subject':subject, 'date':'20260730','session': '017',
               'brainArea': 'A2_highFreq', 'sessionLabel': 'tuningAM',
               'pmt': [0,1], 'paradigm':'am_tuning'}
 sessions.append(newSession)
+#WF_map imag039_20260716_115004
 #220 trials
 
 newSession = {'subject':subject, 'date':'20260730','session': '018',
@@ -509,6 +527,7 @@ newSession = {'subject':subject, 'date':'20260730','session': '018',
               'brainArea': 'AAF_lowFreq', 'sessionLabel': 'AMfading',
               'pmt': [0,1], 'paradigm':'sound_tuning'}
 sessions.append(newSession)
+#WF_map imag039_20260716_115004
 #320 trials
 
 newSession = {'subject':subject, 'date':'20260730','session': '019',
@@ -517,6 +536,7 @@ newSession = {'subject':subject, 'date':'20260730','session': '019',
               'brainArea': 'AAF_lowFreq', 'sessionLabel': 'tuningFreq',
               'pmt': [0,1], 'paradigm':'am_tuning'}
 sessions.append(newSession)
+#WF_map imag039_20260716_115004
 #320 trials
 
 newSession = {'subject':subject, 'date':'20260730','session': '020',
@@ -525,6 +545,7 @@ newSession = {'subject':subject, 'date':'20260730','session': '020',
               'brainArea': 'AAF_lowFreq', 'sessionLabel': 'tuningAM',
               'pmt': [0,1], 'paradigm':'am_tuning'}
 sessions.append(newSession)
+#WF_map imag039_20260716_115004
 #220 trials
 
 newSession = {'subject':subject, 'date':'20260730','session': '021',
@@ -533,6 +554,7 @@ newSession = {'subject':subject, 'date':'20260730','session': '021',
               'brainArea': 'AAF_lowFreq', 'sessionLabel': 'AMfading',
               'pmt': [0,1], 'paradigm':'sound_tuning'}
 sessions.append(newSession)
+#WF_map imag039_20260716_115004
 #320 trials
 
 newSession = {'subject':subject, 'date':'20260730','session': '022',
@@ -541,6 +563,7 @@ newSession = {'subject':subject, 'date':'20260730','session': '022',
               'brainArea': 'AAF_lowFreq', 'sessionLabel': 'tuningFreq',
               'pmt': [0,1], 'paradigm':'am_tuning'}
 sessions.append(newSession)
+#WF_map imag039_20260716_115004
 #320 trials
 
 newSession = {'subject':subject, 'date':'20260730','session': '023',
@@ -549,6 +572,7 @@ newSession = {'subject':subject, 'date':'20260730','session': '023',
               'brainArea': 'AAF_lowFreq', 'sessionLabel': 'tuningAM',
               'pmt': [0,1], 'paradigm':'am_tuning'}
 sessions.append(newSession)
+#WF_map imag039_20260716_115004
 #220 trials
 
 newSession = {'subject':subject, 'date':'20260730','session': '024',
@@ -557,6 +581,7 @@ newSession = {'subject':subject, 'date':'20260730','session': '024',
               'brainArea': 'AAF_highFreq', 'sessionLabel': 'AMfading',
               'pmt': [0,1], 'paradigm':'sound_tuning'}
 sessions.append(newSession)
+#WF_map imag039_20260716_115004
 #320 trials
 
 newSession = {'subject':subject, 'date':'20260730','session': '025',
@@ -565,6 +590,7 @@ newSession = {'subject':subject, 'date':'20260730','session': '025',
               'brainArea': 'AAF_highFreq', 'sessionLabel': 'tuningFreq',
               'pmt': [0,1], 'paradigm':'am_tuning'}
 sessions.append(newSession)
+#WF_map imag039_20260716_115004
 #320 trials
 
 newSession = {'subject':subject, 'date':'20260730','session': '026',
@@ -573,6 +599,7 @@ newSession = {'subject':subject, 'date':'20260730','session': '026',
               'brainArea': 'AAF_highFreq', 'sessionLabel': 'tuningAM',
               'pmt': [0,1], 'paradigm':'am_tuning'}
 sessions.append(newSession)
+#WF_map imag039_20260716_115004
 #220 trials
 
 newSession = {'subject':subject, 'date':'20260730','session': '027',
@@ -581,6 +608,7 @@ newSession = {'subject':subject, 'date':'20260730','session': '027',
               'brainArea': 'AAF_highFreq', 'sessionLabel': 'AMfading',
               'pmt': [0,1], 'paradigm':'sound_tuning'}
 sessions.append(newSession)
+#WF_map imag039_20260716_115004
 #320 trials
 
 newSession = {'subject':subject, 'date':'20260730','session': '028',
@@ -589,6 +617,7 @@ newSession = {'subject':subject, 'date':'20260730','session': '028',
               'brainArea': 'AAF_highFreq', 'sessionLabel': 'tuningFreq',
               'pmt': [0,1], 'paradigm':'am_tuning'}
 sessions.append(newSession)
+#WF_map imag039_20260716_115004
 #320 trials
 
 newSession = {'subject':subject, 'date':'20260730','session': '029',
@@ -597,6 +626,7 @@ newSession = {'subject':subject, 'date':'20260730','session': '029',
               'brainArea': 'AAF_highFreq', 'sessionLabel': 'tuningAM',
               'pmt': [0,1], 'paradigm':'am_tuning'}
 sessions.append(newSession)
+#WF_map imag039_20260716_115004
 #220 trials
 
 newSession = {'subject':subject, 'date':'20260910','session': '000', 'FOV#':0,
