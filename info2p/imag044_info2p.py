@@ -1343,6 +1343,7 @@ newSession = {'subject':subject, 'date':'20261208','session': '016', 'FOV#':1,
               'brainArea': 'AAF_highFreq', 'sessionLabel': 'fading_noise_45_75dB',
               'pmt': [0,1], 'paradigm':'sound_tuning'}
 sessions.append(newSession)
+#WF_map imag044_20261110_130331
 #350 trials
 #45 to 75 dB SPL
 #total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=8260
