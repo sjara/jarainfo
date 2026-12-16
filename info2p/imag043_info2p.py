@@ -943,7 +943,7 @@ sessions.append(newSession)
 #WF_map imag043_20261106_140011
 #320 trials
 #72 dB SPL
-#BF mode at 
+#BF modes at 2982 and 5429 Hz
 #total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=7550
 #session start at 10:59 am
 
