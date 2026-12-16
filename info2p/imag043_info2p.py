@@ -1075,5 +1075,21 @@ sessions.append(newSession)
 #BF modes at 
 #total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=7550
 #session start at 1:52 pm
+#aborted - no Cells!
+
+newSession = {'subject':subject, 'date':'20261216','session': '012', 'FOV#':3,
+              'fps': 9.96, 'magnification': 2.0, 'depth': 313.95, 'angle': 42.22,
+              'laserPower': 75,'wavelength': 920, 'nFrames': 7550,
+              'brainArea': 'AAF_highFreq', 'sessionLabel': 'pure_tones_72dB',
+              'pmt': [0,1], 'paradigm':'sound_tuning'}
+sessions.append(newSession)
+#WF_map imag043_20261106_140011
+#320 trials
+#72 dB SPL
+#BF modes at 
+#total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=7550
+#session start at 2:04 pm
+
+
 
 
