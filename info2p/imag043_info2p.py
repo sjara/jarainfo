@@ -1066,7 +1066,7 @@ sessions.append(newSession)
 newSession = {'subject':subject, 'date':'20261216','session': '011', 'FOV#':2,
               'fps': 9.96, 'magnification': 2.0, 'depth': 304.32, 'angle': 42.22,
               'laserPower': 77,'wavelength': 920, 'nFrames': 7550,
-              'brainArea': 'A2_highFreq', 'sessionLabel': 'pure_tones_72dB',
+              'brainArea': 'AAF_highFreq', 'sessionLabel': 'pure_tones_72dB',
               'pmt': [0,1], 'paradigm':'sound_tuning'}
 sessions.append(newSession)
 #WF_map imag043_20261106_140011
