@@ -1023,3 +1023,16 @@ sessions.append(newSession)
 #70 dB SPL
 #total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=8260
 #session start at 12:53 pm
+#added gel after this session but did not move FOV at all
+
+newSession = {'subject':subject, 'date':'20261216','session': '008', 'FOV#':1,
+              'fps': 9.96, 'magnification': 2.0, 'depth': 300.56, 'angle': 42.22,
+              'laserPower': 63,'wavelength': 920, 'nFrames': 5900,
+              'brainArea': 'A2_highFreq', 'sessionLabel': 'am_noise_68dB',
+              'pmt': [0,1], 'paradigm':'sound_tuning'}
+sessions.append(newSession)
+#WF_map imag043_20261106_140011
+#250 trials
+#68 dB SPL
+#total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=5900
+#session start at 1:10 pm
