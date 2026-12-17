@@ -553,7 +553,7 @@ sessions.append(newSession)
 #center freq 14700 Hz
 #total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=8260
 #session start at 11:28 am
-#use this band noise for 14.7 kHz, not session 004 (aborted)
+#use this band noise for 14.7 kHz, not session 004
 
 newSession = {'subject':subject, 'date':'20261201','session': '006', 'FOV#':0,
               'fps': 9.96, 'magnification': 2.0, 'depth': 346.81, 'angle': 42.78,
