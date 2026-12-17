@@ -282,7 +282,7 @@ newSession = {'subject':subject, 'date':'20261217','session': '008', 'FOV#':2,
 sessions.append(newSession)
 #WF_map imag045_20261208_125742
 #320 trials
-#72 dB SPL
+#71.4 dB SPL
 #BF mode at 
 #total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=7550
 #session start at 12:46 pm
