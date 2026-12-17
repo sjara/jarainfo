@@ -226,8 +226,8 @@ sessions.append(newSession)
 #accidentally exited sound_tuning.py before 2p acquisition was done but after sound presentation finished.
 
 newSession = {'subject':subject, 'date':'20261217','session': '004', 'FOV#':0,
-              'fps': 9.96, 'magnification': 2.0, 'depth': 181.86, 'angle': 42.37,
-              'laserPower': 36,'wavelength': 920, 'nFrames': 5900,
+              'fps': 9.96, 'magnification': 2.0, 'depth': 181.86, 'angle': 44.18,
+              'laserPower': 34,'wavelength': 920, 'nFrames': 5900,
               'brainArea': 'AAF_lowFreq', 'sessionLabel': 'chord_tones_68dB',
               'pmt': [0,1], 'paradigm':'sound_tuning'}
 sessions.append(newSession)
@@ -238,3 +238,14 @@ sessions.append(newSession)
 #total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=5900
 #session start at 11:53 am
 
+newSession = {'subject':subject, 'date':'20261217','session': '005', 'FOV#':0,
+              'fps': 9.96, 'magnification': 2.0, 'depth': 181.86, 'angle': 44.18,
+              'laserPower': 34,'wavelength': 920, 'nFrames': 8260,
+              'brainArea': 'AAF_lowFreq', 'sessionLabel': 'fm_sounds_frange_70dB',
+              'pmt': [0,1], 'paradigm':'sound_tuning'}
+sessions.append(newSession)
+#WF_map imag045_20261208_125742
+#350 trials
+#70 dB SPL
+#total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=8260
+#session start at 12:03 pm
