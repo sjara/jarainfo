@@ -273,6 +273,7 @@ sessions.append(newSession)
 #45 to 75 dB SPL
 #total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=8260
 #session start at 12:28 pm
+#added gel after this session, before moving to FOV2. Did not remove objective from focal plane.
 
 newSession = {'subject':subject, 'date':'20261217','session': '008', 'FOV#':2,
               'fps': 9.96, 'magnification': 2.0, 'depth': 128.23, 'angle': 44.18,
