@@ -313,4 +313,19 @@ sessions.append(newSession)
 #BF mode at 
 #total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=7550
 #session start at 1:42 pm
+#still no BF cells!
+
+newSession = {'subject':subject, 'date':'20261217','session': '011', 'FOV#':4,
+              'fps': 9.96, 'magnification': 2.0, 'depth': 192.12, 'angle': 44.18,
+              'laserPower': 35,'wavelength': 920, 'nFrames': 7550,
+              'brainArea': 'AAF_highFreq', 'sessionLabel': 'pure_tones_72dB',
+              'pmt': [0,1], 'paradigm':'sound_tuning'}
+sessions.append(newSession)
+#WF_map imag045_20261208_125742
+#320 trials
+#72 dB SPL
+#BF mode at 
+#total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=7550
+#session start at 2:13 pm
+#ran after restarting sound server and checking status of mouse
 
