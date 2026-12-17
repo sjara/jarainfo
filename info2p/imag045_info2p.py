@@ -183,6 +183,7 @@ sessions.append(newSession)
 #BF modes 
 #total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=7550
 #session start at 10:14 am
+#no sound responsive cells, maybe that WF low freq peak here is artifact?
 
 newSession = {'subject':subject, 'date':'20261217','session': '001', 'FOV#':1,
               'fps': 9.96, 'magnification': 2.0, 'depth': 181.86, 'angle': 44.18,
