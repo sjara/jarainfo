@@ -70,7 +70,7 @@ newSession = {'subject':subject, 'date':'20261109', 'time': '143917', 'suffix':'
               'LED':9, 'depth':300, 'frequencies':[3,4.8,7.5,12,18.5,30], 'intensities':[70,65,60,55,60,70],
               'paradigm':'widefield_mapping'}
 sessions.append(newSession)
-#11400 fr, 150 trials, session 001
+#11400 fr, 300 trials, session 001
 #testing a full frequency sweep
 
 newSession = {'subject':subject, 'date':'20261109', 'time': '145752', 'suffix':'EDV',
@@ -78,6 +78,21 @@ newSession = {'subject':subject, 'date':'20261109', 'time': '145752', 'suffix':'
               'LED':9, 'depth':300, 'frequencies':[3,4.8,7.5,12,18.5,30], 'intensities':[65,55,55,50,55,65],
               'paradigm':'widefield_mapping'}
 sessions.append(newSession)
-#11400 fr, 150 trials, session 002
+#11400 fr, 300 trials, session 002
 #testing a full frequency sweep with slightly lower intensities
 
+newSession = {'subject':subject, 'date':'20261217', 'time': '131734', 'suffix':'EDV',
+              'sessionLabel': 'intensitytoneTrains', 'signalType':signalType, 
+              'LED':8, 'depth':300, 'frequencies':[3,10,30], 'intensities':[65,45,65],
+              'paradigm':'widefield_mapping'}
+sessions.append(newSession)
+#5700 fr, 150 trials, session 000
+#testing a standard 3 frequency range to test the window clarity
+
+ewSession = {'subject':subject, 'date':'20261217', 'time': '133205', 'suffix':'EDV',
+              'sessionLabel': 'intensitytoneTrains', 'signalType':signalType, 
+              'LED':8, 'depth':300, 'frequencies':[3,4,5.3,7,9.5,12.7,16.9,22.5,30], 'intensities':[70,65,65,60,55,55,60,65,65],
+              'paradigm':'widefield_mapping'}
+sessions.append(newSession)
+#17100 fr, 450 trials, session 001
+#last ditch effort to try to get anything out of this window
