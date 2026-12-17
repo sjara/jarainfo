@@ -35,6 +35,7 @@ newSession = {'subject':subject, 'date':'20261110','session': '000', 'FOV#':0,
               'brainArea': 'A1_lowFreq', 'sessionLabel': 'pure_tones_72dB',
               'pmt': [0,1], 'paradigm':'sound_tuning'}
 sessions.append(newSession)
+#WF_map imag043_20261106_140011
 #320 trials
 #72 dB SPL
 #BF modes 3641 and 6629 Hz
@@ -47,6 +48,7 @@ newSession = {'subject':subject, 'date':'20261110','session': '001', 'FOV#':0,
               'brainArea': 'A1_lowFreq', 'sessionLabel': 'band_noise_70dB',
               'pmt': [0,1], 'paradigm':'sound_tuning'}
 sessions.append(newSession)
+#WF_map imag043_20261106_140011
 #350 trials
 #70 dB SPL
 #center freq 3641 Hz
@@ -59,6 +61,7 @@ newSession = {'subject':subject, 'date':'20261110','session': '002', 'FOV#':0,
               'brainArea': 'A1_lowFreq', 'sessionLabel': 'band_noise_70dB',
               'pmt': [0,1], 'paradigm':'sound_tuning'}
 sessions.append(newSession)
+#WF_map imag043_20261106_140011
 #350 trials
 #70 dB SPL
 #center freq 6629 Hz
@@ -71,6 +74,7 @@ newSession = {'subject':subject, 'date':'20261110','session': '003', 'FOV#':0,
               'brainArea': 'A1_lowFreq', 'sessionLabel': 'noise_pair_62dB',
               'pmt': [0,1], 'paradigm':'sound_tuning'}
 sessions.append(newSession)
+#WF_map imag043_20261106_140011
 #350 trials
 #62 dB SPL
 #center freq 3641 Hz
@@ -83,6 +87,7 @@ newSession = {'subject':subject, 'date':'20261110','session': '004', 'FOV#':0,
               'brainArea': 'A1_lowFreq', 'sessionLabel': 'noise_pair_62dB',
               'pmt': [0,1], 'paradigm':'sound_tuning'}
 sessions.append(newSession)
+#WF_map imag043_20261106_140011
 #350 trials
 #62 dB SPL
 #center freq 6629 Hz
@@ -95,6 +100,7 @@ newSession = {'subject':subject, 'date':'20261110','session': '005', 'FOV#':0,
               'brainArea': 'A1_lowFreq', 'sessionLabel': 'chord_tones_70dB',
               'pmt': [0,1], 'paradigm':'sound_tuning'}
 sessions.append(newSession)
+#WF_map imag043_20261106_140011
 #250 trials
 #70 dB SPL
 #center freq 3641 Hz
@@ -107,6 +113,7 @@ newSession = {'subject':subject, 'date':'20261110','session': '006', 'FOV#':0,
               'brainArea': 'A1_lowFreq', 'sessionLabel': 'chord_tones_70dB',
               'pmt': [0,1], 'paradigm':'sound_tuning'}
 sessions.append(newSession)
+#WF_map imag043_20261106_140011
 #250 trials
 #70 dB SPL
 #F0 6629 Hz
@@ -119,6 +126,7 @@ newSession = {'subject':subject, 'date':'20261110','session': '007', 'FOV#':0,
               'brainArea': 'A1_lowFreq', 'sessionLabel': 'fm_sounds_frange_70dB',
               'pmt': [0,1], 'paradigm':'sound_tuning'}
 sessions.append(newSession)
+#WF_map imag043_20261106_140011
 #350 trials
 #70 dB SPL
 #center freq 8000 Hz
@@ -131,6 +139,7 @@ newSession = {'subject':subject, 'date':'20261110','session': '008', 'FOV#':0,
               'brainArea': 'A1_lowFreq', 'sessionLabel': 'am_noise_68dB',
               'pmt': [0,1], 'paradigm':'sound_tuning'}
 sessions.append(newSession)
+#WF_map imag043_20261106_140011
 #250 trials
 #68 dB SPL
 #total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=5900
@@ -142,6 +151,7 @@ newSession = {'subject':subject, 'date':'20261110','session': '009', 'FOV#':0,
               'brainArea': 'A1_lowFreq', 'sessionLabel': 'fading_noise_45_75dB',
               'pmt': [0,1], 'paradigm':'sound_tuning'}
 sessions.append(newSession)
+#WF_map imag043_20261106_140011
 #350 trials
 #45 to 75 dB SPL
 #total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=8260
@@ -155,6 +165,7 @@ newSession = {'subject':subject, 'date':'20261110','session': '010', 'FOV#':1,
               'brainArea': 'AAF_lowFreq', 'sessionLabel': 'pure_tones_71_4dB',
               'pmt': [0,1], 'paradigm':'sound_tuning'}
 sessions.append(newSession)
+#WF_map imag043_20261106_140011
 #320 trials
 #71.4 dB SPL
 #BF mode 
@@ -169,6 +180,7 @@ newSession = {'subject':subject, 'date':'20261110','session': '011', 'FOV#':2,
               'brainArea': 'AAF_lowFreq', 'sessionLabel': 'pure_tones_72dB',
               'pmt': [0,1], 'paradigm':'sound_tuning'}
 sessions.append(newSession)
+#WF_map imag043_20261106_140011
 #320 trials
 #72 dB SPL
 #BF mode 8260 Hz
@@ -181,6 +193,7 @@ newSession = {'subject':subject, 'date':'20261110','session': '012', 'FOV#':2,
               'brainArea': 'AAF_lowFreq', 'sessionLabel': 'band_noise_70dB',
               'pmt': [0,1], 'paradigm':'sound_tuning'}
 sessions.append(newSession)
+#WF_map imag043_20261106_140011
 #350 trials
 #70 dB SPL
 #center freq 8094 Hz
@@ -193,6 +206,7 @@ newSession = {'subject':subject, 'date':'20261110','session': '013', 'FOV#':2,
               'brainArea': 'AAF_lowFreq', 'sessionLabel': 'noise_pair_62dB',
               'pmt': [0,1], 'paradigm':'sound_tuning'}
 sessions.append(newSession)
+#WF_map imag043_20261106_140011
 #350 trials
 #62 dB SPL
 #center freq 8094 Hz
@@ -205,6 +219,7 @@ newSession = {'subject':subject, 'date':'20261110','session': '014', 'FOV#':2,
               'brainArea': 'AAF_lowFreq', 'sessionLabel': 'chord_tones_70dB',
               'pmt': [0,1], 'paradigm':'sound_tuning'}
 sessions.append(newSession)
+#WF_map imag043_20261106_140011
 #250 trials
 #70 dB SPL
 #F0 8094 Hz
@@ -217,6 +232,7 @@ newSession = {'subject':subject, 'date':'20261110','session': '015', 'FOV#':2,
               'brainArea': 'AAF_lowFreq', 'sessionLabel': 'fm_sounds_frange_70dB',
               'pmt': [0,1], 'paradigm':'sound_tuning'}
 sessions.append(newSession)
+#WF_map imag043_20261106_140011
 #350 trials
 #70 dB SPL
 #total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=8260
@@ -228,6 +244,7 @@ newSession = {'subject':subject, 'date':'20261110','session': '016', 'FOV#':2,
               'brainArea': 'AAF_lowFreq', 'sessionLabel': 'am_noise_68dB',
               'pmt': [0,1], 'paradigm':'sound_tuning'}
 sessions.append(newSession)
+#WF_map imag043_20261106_140011
 #350 trials
 #68 dB SPL
 #total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=5900
@@ -239,6 +256,7 @@ newSession = {'subject':subject, 'date':'20261110','session': '017', 'FOV#':2,
               'brainArea': 'AAF_lowFreq', 'sessionLabel': 'fading_noise_45_75dB',
               'pmt': [0,1], 'paradigm':'sound_tuning'}
 sessions.append(newSession)
+#WF_map imag043_20261106_140011
 #350 trials
 #45 to 75 dB SPL
 #total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=8260
@@ -250,6 +268,7 @@ newSession = {'subject':subject, 'date':'20261112','session': '000', 'FOV#':0,
               'brainArea': 'A1_lowFreq', 'sessionLabel': 'pure_tones_72dB',
               'pmt': [0,1], 'paradigm':'sound_tuning'}
 sessions.append(newSession)
+#WF_map imag043_20261106_140011
 #320 trials
 #72 dB SPL
 #BF mode 9884 chords, 12740 noise pair and band noise
@@ -262,6 +281,7 @@ newSession = {'subject':subject, 'date':'20261112','session': '001', 'FOV#':0,
               'brainArea': 'A1_lowFreq', 'sessionLabel': 'band_noise_70dB',
               'pmt': [0,1], 'paradigm':'sound_tuning'}
 sessions.append(newSession)
+#WF_map imag043_20261106_140011
 #350 trials
 #70 dB SPL
 #center freq 12740 Hz
@@ -274,6 +294,7 @@ newSession = {'subject':subject, 'date':'20261112','session': '002', 'FOV#':0,
               'brainArea': 'A1_lowFreq', 'sessionLabel': 'noise_pair_62dB',
               'pmt': [0,1], 'paradigm':'sound_tuning'}
 sessions.append(newSession)
+#WF_map imag043_20261106_140011
 #350 trials
 #62 dB SPL
 #center freq 12740 Hz
@@ -288,6 +309,7 @@ newSession = {'subject':subject, 'date':'20261112','session': '003', 'FOV#':0,
               'brainArea': 'A1_lowFreq', 'sessionLabel': 'chord_tones_68dB',
               'pmt': [0,1], 'paradigm':'sound_tuning'}
 sessions.append(newSession)
+#WF_map imag043_20261106_140011
 #250 trials
 #68 dB SPL
 #F0 9884 Hz
@@ -300,6 +322,7 @@ newSession = {'subject':subject, 'date':'20261112','session': '004', 'FOV#':0,
               'brainArea': 'A1_lowFreq', 'sessionLabel': 'fm_sounds_frange_70dB',
               'pmt': [0,1], 'paradigm':'sound_tuning'}
 sessions.append(newSession)
+#WF_map imag043_20261106_140011
 #350 trials
 #70 dB SPL
 #total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=8260
@@ -311,6 +334,7 @@ newSession = {'subject':subject, 'date':'20261112','session': '005', 'FOV#':0,
               'brainArea': 'A1_lowFreq', 'sessionLabel': 'am_noise_68dB',
               'pmt': [0,1], 'paradigm':'sound_tuning'}
 sessions.append(newSession)
+#WF_map imag043_20261106_140011
 #250 trials
 #68 dB SPL
 #total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=5900
@@ -322,6 +346,7 @@ newSession = {'subject':subject, 'date':'20261112','session': '006', 'FOV#':0,
               'brainArea': 'A1_lowFreq', 'sessionLabel': 'fading_noise_45_75dB',
               'pmt': [0,1], 'paradigm':'sound_tuning'}
 sessions.append(newSession)
+#WF_map imag043_20261106_140011
 #350 trials
 #45 to 75 dB SPL
 #total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=8260
@@ -333,6 +358,7 @@ newSession = {'subject':subject, 'date':'20261112','session': '007', 'FOV#':1,
               'brainArea': 'AAF_lowFreq', 'sessionLabel': 'pure_tones_72dB',
               'pmt': [0,1], 'paradigm':'sound_tuning'}
 sessions.append(newSession)
+#WF_map imag043_20261106_140011
 #320 trials
 #72 dB SPL
 #BF mode not enough cells
@@ -346,6 +372,7 @@ newSession = {'subject':subject, 'date':'20261112','session': '008', 'FOV#':2,
               'brainArea': 'AAF_lowFreq', 'sessionLabel': 'pure_tones_72dB',
               'pmt': [0,1], 'paradigm':'sound_tuning'}
 sessions.append(newSession)
+#WF_map imag043_20261106_140011
 #320 trials
 #72 dB SPL
 #BF mode 8000 kHz
@@ -358,6 +385,7 @@ newSession = {'subject':subject, 'date':'20261112','session': '009', 'FOV#':2,
               'brainArea': 'AAF_lowFreq', 'sessionLabel': 'band_noise_70dB',
               'pmt': [0,1], 'paradigm':'sound_tuning'}
 sessions.append(newSession)
+#WF_map imag043_20261106_140011
 #350 trials
 #70 dB SPL
 #center freq 8000 Hz
@@ -370,6 +398,7 @@ newSession = {'subject':subject, 'date':'20261112','session': '010', 'FOV#':2,
               'brainArea': 'AAF_lowFreq', 'sessionLabel': 'noise_pair_62dB',
               'pmt': [0,1], 'paradigm':'sound_tuning'}
 sessions.append(newSession)
+#WF_map imag043_20261106_140011
 #350 trials
 #62 dB SPL
 #center freq 8000 Hz
@@ -382,6 +411,7 @@ newSession = {'subject':subject, 'date':'20261112','session': '011', 'FOV#':2,
               'brainArea': 'AAF_lowFreq', 'sessionLabel': 'chord_tones_68dB',
               'pmt': [0,1], 'paradigm':'sound_tuning'}
 sessions.append(newSession)
+#WF_map imag043_20261106_140011
 #250 trials
 #68 dB SPL
 #F0 8000 Hz
@@ -394,6 +424,7 @@ newSession = {'subject':subject, 'date':'20261112','session': '012', 'FOV#':2,
               'brainArea': 'AAF_lowFreq', 'sessionLabel': 'fm_sounds_frange_70dB',
               'pmt': [0,1], 'paradigm':'sound_tuning'}
 sessions.append(newSession)
+#WF_map imag043_20261106_140011
 #350 trials
 #70 dB SPL
 #total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=8260
@@ -405,6 +436,7 @@ newSession = {'subject':subject, 'date':'20261112','session': '013', 'FOV#':2,
               'brainArea': 'AAF_lowFreq', 'sessionLabel': 'am_noise_68dB',
               'pmt': [0,1], 'paradigm':'sound_tuning'}
 sessions.append(newSession)
+#WF_map imag043_20261106_140011
 #250 trials
 #68 dB SPL
 #total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=5900
@@ -416,6 +448,7 @@ newSession = {'subject':subject, 'date':'20261112','session': '014', 'FOV#':2,
               'brainArea': 'AAF_lowFreq', 'sessionLabel': 'fading_noise_45_75dB',
               'pmt': [0,1], 'paradigm':'sound_tuning'}
 sessions.append(newSession)
+#WF_map imag043_20261106_140011
 #350 trials
 #45 to 75 dB SPL
 #total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=8260
