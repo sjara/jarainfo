@@ -249,3 +249,27 @@ sessions.append(newSession)
 #70 dB SPL
 #total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=8260
 #session start at 12:03 pm
+
+newSession = {'subject':subject, 'date':'20261217','session': '006', 'FOV#':0,
+              'fps': 9.96, 'magnification': 2.0, 'depth': 181.86, 'angle': 44.18,
+              'laserPower': 34,'wavelength': 920, 'nFrames': 5900,
+              'brainArea': 'AAF_lowFreq', 'sessionLabel': 'am_noise_68dB',
+              'pmt': [0,1], 'paradigm':'sound_tuning'}
+sessions.append(newSession)
+#WF_map imag045_20261208_125742
+#250 trials
+#68 dB SPL
+#total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=5900
+#session start at 12:18 pm
+
+newSession = {'subject':subject, 'date':'20261217','session': '007', 'FOV#':0,
+              'fps': 9.96, 'magnification': 2.0, 'depth': 181.86, 'angle': 44.18,
+              'laserPower': 35,'wavelength': 920, 'nFrames': 8260,
+              'brainArea': 'AAF_lowFreq', 'sessionLabel': 'fading_noise_45_75dB',
+              'pmt': [0,1], 'paradigm':'sound_tuning'}
+sessions.append(newSession)
+#WF_map imag045_20261208_125742
+#350 trials
+#45 to 75 dB SPL
+#total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=8260
+#session start at 12:28 pm
