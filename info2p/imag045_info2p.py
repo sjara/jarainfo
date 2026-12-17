@@ -198,7 +198,7 @@ sessions.append(newSession)
 #total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=7550
 #session start at 10:45 am
 
-newSession = {'subject':subject, 'date':'20261217','session': '002', 'FOV#':0,
+newSession = {'subject':subject, 'date':'20261217','session': '002', 'FOV#':1,
               'fps': 9.96, 'magnification': 2.0, 'depth': 181.86, 'angle': 44.18,
               'laserPower': 34,'wavelength': 920, 'nFrames': 8260,
               'brainArea': 'AAF_lowFreq', 'sessionLabel': 'band_noise_70dB',
@@ -211,7 +211,7 @@ sessions.append(newSession)
 #total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=8260
 #session start at 11:23 am
 
-newSession = {'subject':subject, 'date':'20261217','session': '003', 'FOV#':0,
+newSession = {'subject':subject, 'date':'20261217','session': '003', 'FOV#':1,
               'fps': 9.96, 'magnification': 2.0, 'depth': 181.86, 'angle': 44.18,
               'laserPower': 34,'wavelength': 920, 'nFrames': 8260,
               'brainArea': 'AAF_lowFreq', 'sessionLabel': 'noise_pair_62dB',
@@ -225,7 +225,7 @@ sessions.append(newSession)
 #session start at 11:38 am
 #accidentally exited sound_tuning.py before 2p acquisition was done but after sound presentation finished.
 
-newSession = {'subject':subject, 'date':'20261217','session': '004', 'FOV#':0,
+newSession = {'subject':subject, 'date':'20261217','session': '004', 'FOV#':1,
               'fps': 9.96, 'magnification': 2.0, 'depth': 181.86, 'angle': 44.18,
               'laserPower': 34,'wavelength': 920, 'nFrames': 5900,
               'brainArea': 'AAF_lowFreq', 'sessionLabel': 'chord_tones_68dB',
@@ -238,7 +238,7 @@ sessions.append(newSession)
 #total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=5900
 #session start at 11:53 am
 
-newSession = {'subject':subject, 'date':'20261217','session': '005', 'FOV#':0,
+newSession = {'subject':subject, 'date':'20261217','session': '005', 'FOV#':1,
               'fps': 9.96, 'magnification': 2.0, 'depth': 181.86, 'angle': 44.18,
               'laserPower': 34,'wavelength': 920, 'nFrames': 8260,
               'brainArea': 'AAF_lowFreq', 'sessionLabel': 'fm_sounds_frange_70dB',
@@ -250,7 +250,7 @@ sessions.append(newSession)
 #total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=8260
 #session start at 12:03 pm
 
-newSession = {'subject':subject, 'date':'20261217','session': '006', 'FOV#':0,
+newSession = {'subject':subject, 'date':'20261217','session': '006', 'FOV#':1,
               'fps': 9.96, 'magnification': 2.0, 'depth': 181.86, 'angle': 44.18,
               'laserPower': 34,'wavelength': 920, 'nFrames': 5900,
               'brainArea': 'AAF_lowFreq', 'sessionLabel': 'am_noise_68dB',
@@ -262,7 +262,7 @@ sessions.append(newSession)
 #total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=5900
 #session start at 12:18 pm
 
-newSession = {'subject':subject, 'date':'20261217','session': '007', 'FOV#':0,
+newSession = {'subject':subject, 'date':'20261217','session': '007', 'FOV#':1,
               'fps': 9.96, 'magnification': 2.0, 'depth': 181.86, 'angle': 44.18,
               'laserPower': 35,'wavelength': 920, 'nFrames': 8260,
               'brainArea': 'AAF_lowFreq', 'sessionLabel': 'fading_noise_45_75dB',
@@ -273,3 +273,17 @@ sessions.append(newSession)
 #45 to 75 dB SPL
 #total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=8260
 #session start at 12:28 pm
+
+newSession = {'subject':subject, 'date':'20261217','session': '008', 'FOV#':2,
+              'fps': 9.96, 'magnification': 2.0, 'depth': 128.23, 'angle': 44.18,
+              'laserPower': 31,'wavelength': 920, 'nFrames': 7550,
+              'brainArea': 'AAF_highFreq', 'sessionLabel': 'pure_tones_72dB',
+              'pmt': [0,1], 'paradigm':'sound_tuning'}
+sessions.append(newSession)
+#WF_map imag045_20261208_125742
+#320 trials
+#72 dB SPL
+#BF mode at 
+#total frames = scan rate * #trials * (stim_dur + isi_mean)*1.128=7550
+#session start at 12:46 pm
+
